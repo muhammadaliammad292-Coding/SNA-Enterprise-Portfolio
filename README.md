@@ -70,7 +70,7 @@ Permissions are applied through a multi-tier structure where intersecting bounda
 ---
 
 ## 🌐 Live Interactive View
-👉 **[Click Here to View the Full 121-Page PDF Report Live on the Web](YOUR_GITHUB_PAGES_LINK_WILL_GO_HERE)**
+👉 **[Click Here to View the Full 121-Page PDF Report Live on the Web](https://muhammadaliammad292-coding.github.io/SNA-Enterprise-Portfolio/)**
 
 ---
 
