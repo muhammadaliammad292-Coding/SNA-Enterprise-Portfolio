@@ -1,12 +1,10 @@
 # 🏛️ Enterprise Windows Server Administration Lab Portfolio
-**A Hands-On System & Network Infrastructure Engineering Build**
+**A Hands-On System & Network Infrastructure Administration Portfolio**
 
 ---
 
 ## 📋 Project Overview
-This repository contains the complete documentation, design framework and verification architectures for a production-grade enterprise Windows Server ecosystem. Built entirely within a secured, hardware-isolated virtualization boundary using Microsoft Hyper-V, this environment maps out a complete operational enterprise lifecycle: from virtualization foundations to strict centralized access policies, diagnostic failovers and remote server hardening profiles.
-
-The complete 121-page system architecture documentation is available directly in this repository as: `SNA Enterprise Project Report.pdf`.
+This repository contains the complete documentation, design framework, and verification architectures for a production-grade enterprise Windows Server ecosystem. Built entirely within a secured, hardware-isolated virtualization boundary using Microsoft Hyper-V, this environment maps out a complete operational enterprise lifecycle: from virtualization foundations to strict centralized access policies, diagnostic failovers, and remote server hardening profiles.
 
 ---
 
@@ -68,6 +66,11 @@ Permissions are applied through a multi-tier structure where intersecting bounda
 * **Hypervisor Layer**: Microsoft Hyper-V (Internal Isolated V-Switch: `SNA-Internal`)
 * **Domain Controller Host (`SNA-WS01`)**: `10.10.50.10` (Static)
 * **Client Workstation (`SNA-WIN01`)**: `10.10.50.20` (DHCP Reserved)
+
+---
+
+## 🌐 Live Interactive View
+👉 **[Click Here to View the Full 121-Page PDF Report Live on the Web](YOUR_GITHUB_PAGES_LINK_WILL_GO_HERE)**
 
 ---
 
